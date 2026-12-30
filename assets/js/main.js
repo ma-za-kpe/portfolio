@@ -45,29 +45,6 @@
     reveals.forEach((el) => el.classList.add("is-in"));
   }
 
-  // Count-up numbers
-  const counters = document.querySelectorAll("[data-count]");
-  if ("IntersectionObserver" in window && !reduced) {
-    const co = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        const target = Number(el.dataset.count);
-        const start = performance.now();
-        const dur = 1400;
-        const tick = (now) => {
-          const p = Math.min((now - start) / dur, 1);
-          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 4)));
-          if (p < 1) requestAnimationFrame(tick);
-        };
-        el.textContent = "0";
-        requestAnimationFrame(tick);
-        co.unobserve(el);
-      });
-    }, { threshold: 0.6 });
-    counters.forEach((el) => co.observe(el));
-  }
-
   // Rotating words in the hero
   const rotator = document.querySelector(".rotator");
   if (rotator) {

@@ -12,7 +12,7 @@ index.html            main page (SEO meta, Open Graph, JSON-LD Person/ProfilePag
 brand.html            brand guidelines + downloadable assets
 404.html              custom not-found page
 assets/css/main.css   design tokens + all styles
-assets/js/main.js     animations: reveals, counters, rotator, magnetic buttons
+assets/js/main.js     animations: reveals, rotator, magnetic buttons
 assets/js/analytics.js GA4 + engagement events (set GA4_ID to enable)
 assets/brand/         logo SVGs, favicons, avatar, OG image, LinkedIn/X banners
 sitemap.xml, robots.txt, llms.txt, site.webmanifest
