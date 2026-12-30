@@ -233,7 +233,7 @@ em.serif { color: var(--ember); }
   --crew-orange: #c2410c;
   grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0;
   padding: 0; background: #fff; color: #18181b; border: 0; color-scheme: light;
-  scroll-margin-top: 96px;
+  scroll-margin-top: 120px; /* Clear the fixed navigation after the card rises into place. */
 }
 .crew__main {
   display: grid; align-content: center; gap: 18px; min-width: 0; color: #52525b;
