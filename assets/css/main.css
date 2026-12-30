@@ -145,7 +145,7 @@ em.serif { color: var(--ember); }
 
 /* ---------- marquee ---------- */
 .marquee { border-block: 1px solid var(--line); overflow: hidden; padding: 22px 0; background: var(--ink-2); }
-.marquee__track { display: flex; width: max-content; animation: marquee 48s linear infinite; }
+.marquee__track { display: flex; width: max-content; animation: marquee 82s linear infinite; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
 .marquee ul { display: flex; flex: none; }
 .marquee li { font-size: clamp(20px, 2.6vw, 30px); font-weight: 600; letter-spacing: -.03em; padding: 0 28px; color: var(--mute); display: flex; align-items: center; gap: 56px; white-space: nowrap; }
@@ -434,5 +434,8 @@ em.serif { color: var(--ember); }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
   .hero__title .word { transform: none; }
   .js .reveal { opacity: 1; transform: none; }
-  .marquee__track { animation: none; }
+  .marquee__track { animation: none; width: auto; }
+  .marquee ul { width: 100%; flex-wrap: wrap; justify-content: center; gap: 10px 22px; padding-inline: var(--gutter); }
+  .marquee ul[aria-hidden="true"], .marquee li::after { display: none; }
+  .marquee li { font-size: 18px; padding: 0; }
 }
